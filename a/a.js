@@ -1,7 +1,7 @@
 (() => {
   const { S, NOTES, by, img, note, money, $, $$, intro, stack, show, reduce } = TFT;
   const TINT = { goodbye:'#f3dfc4', razor:'#e4e8cf', cherry:'#f3d6d8', cold:'#dfeeed', silk:'#f6e8c3', shirt:'#e3e0ef', round:'#f2d8c6', dance:'#f5dcdd', salt:'#d6e6eb', booth:'#ead9ca', garden:'#eeeecb', keys:'#efe2cf' };
-  const SHAPE = ['26px', '999px', '999px 999px 26px 26px', '26px'], BH = ['78%', '70%', '74%', '78%'];
+  const SHAPE = ['16%', '999px', '50% 50% 17% 17% / 45% 45% 16% 16%', '16%'], BH = ['78%', '70%', '74%', '78%'];
 
   // Hero bottle, the notes that unpack from it, and scroll
   const bottle = $('#bottle'), burst = $('#burst'), stage = $('.stage'), open = $('.open');
